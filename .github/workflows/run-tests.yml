@@ -32,7 +32,7 @@ jobs:
           import setuptools
 
           package = distribution('robotframework-historic-parser')
-          assert package.version == '0.2.2', package.version
+          assert package.version == '0.3.0', package.version
           assert package.metadata['Requires-Python'] == '>=3.10'
           assert any(
               requirement.startswith('setuptools~=84.0.0')
