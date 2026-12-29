@@ -15,7 +15,7 @@ class TestDBFunctions(unittest.TestCase):
         connect_to_mysql_db(*args)
         self.assertEqual(1, connect_mock.call_count)
         self.assertEqual(connect_mock.call_args_list[0], call(host=args[0], port=args[1],
-                                                              user=args[2], passwd=args[3],
+                                                              user=args[2], password=args[3],
                                                               database=args[4]))
 
     def test_connect_to_mysql_db_error(self):
