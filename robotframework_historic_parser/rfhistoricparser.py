@@ -190,7 +190,7 @@ def connect_to_mysql_db(host, port, user, pwd, db):
             host=host,
             port=port,
             user=user,
-            passwd=pwd,
+            password=pwd,
             database=db
         )
         return mydb
